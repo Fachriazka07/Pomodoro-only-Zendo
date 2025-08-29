@@ -1,0 +1,52 @@
+name: ZenDo
+description: "A new Flutter project."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.0.0
+  shared_preferences: ^2.2.2
+  flutter_local_notifications: ^17.2.2
+  flutter_background_service: ^5.0.10
+  permission_handler: ^11.3.1
+
+  # The following adds the Cupertino Icons font to your application.
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/splashscreen-img.png
+    - assets/notification-icon.png
+    - assets/fonts/
+    - assets/sounds/alarm.mp3
+    - assets/sounds/music/
+    - assets/sounds/ambience/
+
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+        - asset: assets/fonts/Poppins-Bold.ttf
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+    - family: Digital7
+      fonts:
+        - asset: assets/fonts/digital-7.ttf
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/icon.png"
+  remove_alpha_ios: true
